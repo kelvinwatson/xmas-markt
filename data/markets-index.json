@@ -1,6 +1,6 @@
 {
   "isSampleData": false,
-  "generatedAt": "2026-12-28T13:57:34.690Z",
+  "generatedAt": "2026-12-29T13:21:04.045Z",
   "markets": [
     {
       "id": "advent-market-domaene-dahlem-berlin",
@@ -37,7 +37,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:14.288Z"
+      "lastChecked": "2026-12-29T13:19:27.429Z"
     },
     {
       "id": "christmas-market-christmas-garden-berlin",
@@ -74,7 +74,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:14.953Z"
+      "lastChecked": "2026-12-29T13:19:27.884Z"
     },
     {
       "id": "spookily-charming-advent-market-goerzwerk",
@@ -111,7 +111,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:15.792Z"
+      "lastChecked": "2026-12-29T13:19:28.818Z"
     },
     {
       "id": "christmas-market-mexikoplatz-berlin",
@@ -148,7 +148,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:16.533Z"
+      "lastChecked": "2026-12-29T13:19:30.620Z"
     },
     {
       "id": "villa-zauber",
@@ -185,7 +185,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:17.419Z"
+      "lastChecked": "2026-12-29T13:19:31.526Z"
     },
     {
       "id": "weihnachtshaus-villa-donnersmarck-berlin",
@@ -222,7 +222,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:18.197Z"
+      "lastChecked": "2026-12-29T13:19:32.446Z"
     },
     {
       "id": "weinachtsmarkt-ludwig-beck-platz",
@@ -259,7 +259,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:19.104Z"
+      "lastChecked": "2026-12-29T13:19:33.313Z"
     },
     {
       "id": "winterleben-duppel-historic-village",
@@ -296,7 +296,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:19.944Z"
+      "lastChecked": "2026-12-29T13:19:34.240Z"
     },
     {
       "id": "christmas-market-zehlendorf-berlin",
@@ -333,7 +333,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:20.736Z"
+      "lastChecked": "2026-12-29T13:19:35.127Z"
     },
     {
       "id": "christmas-market-alt-rixdorf-berlin",
@@ -370,7 +370,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:21.565Z"
+      "lastChecked": "2026-12-29T13:19:36.214Z"
     },
     {
       "id": "dicke-linda-christmas-market",
@@ -407,7 +407,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:22.393Z"
+      "lastChecked": "2026-12-29T13:19:37.088Z"
     },
     {
       "id": "nordische-maerchenweihnacht-schloss-britz-berlin",
@@ -444,7 +444,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:23.300Z"
+      "lastChecked": "2026-12-29T13:19:38.017Z"
     },
     {
       "id": "christmas-market-alt-buckow-berlin",
@@ -481,7 +481,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:24.066Z"
+      "lastChecked": "2026-12-29T13:19:38.926Z"
     },
     {
       "id": "mandarine-berlins-smallest-christmas-market",
@@ -518,7 +518,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:24.748Z"
+      "lastChecked": "2026-12-29T13:19:39.841Z"
     },
     {
       "id": "christmas-market-kreuzboerg-berlin",
@@ -555,7 +555,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:25.534Z"
+      "lastChecked": "2026-12-29T13:19:40.801Z"
     },
     {
       "id": "christmas-market-rudower-weihnachtsmeile-berlin",
@@ -592,7 +592,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:26.325Z"
+      "lastChecked": "2026-12-29T13:19:41.722Z"
     },
     {
       "id": "winter-wonderland-britzer-garten",
@@ -629,7 +629,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:27.210Z"
+      "lastChecked": "2026-12-29T13:19:42.639Z"
     },
     {
       "id": "christmas-market-st-michaels-heim",
@@ -666,7 +666,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:28.017Z"
+      "lastChecked": "2026-12-29T13:19:43.473Z"
     },
     {
       "id": "breitscheidplatz",
@@ -703,7 +703,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:28.674Z"
+      "lastChecked": "2026-12-29T13:19:44.451Z"
     },
     {
       "id": "christmas-market-at-charlottenburg-palace-berlin",
@@ -740,7 +740,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:29.446Z"
+      "lastChecked": "2026-12-29T13:19:45.450Z"
     },
     {
       "id": "very-british-christmas-weihnachtsmarkt-der-st-georges-church",
@@ -777,7 +777,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:30.227Z"
+      "lastChecked": "2026-12-29T13:19:46.345Z"
     },
     {
       "id": "advent-market-oekowerk-berlin",
@@ -814,7 +814,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:31.040Z"
+      "lastChecked": "2026-12-29T13:19:47.223Z"
     },
     {
       "id": "artisan-advent-karl-august-platz",
@@ -851,7 +851,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:31.962Z"
+      "lastChecked": "2026-12-29T13:19:48.227Z"
     },
     {
       "id": "berlin-christmas-bike-tour",
@@ -888,7 +888,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:32.758Z"
+      "lastChecked": "2026-12-29T13:19:49.101Z"
     },
     {
       "id": "hundeweihnachtsmarkt-berlin",
@@ -925,7 +925,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:33.598Z"
+      "lastChecked": "2026-12-29T13:19:49.971Z"
     },
     {
       "id": "christmas-westend",
@@ -962,7 +962,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:34.579Z"
+      "lastChecked": "2026-12-29T13:19:50.925Z"
     },
     {
       "id": "christmas-market-around-grunewald-church",
@@ -999,7 +999,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:35.384Z"
+      "lastChecked": "2026-12-29T13:19:52.762Z"
     },
     {
       "id": "danish-christmas-market-berlin",
@@ -1036,7 +1036,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:36.168Z"
+      "lastChecked": "2026-12-29T13:19:53.711Z"
     },
     {
       "id": "forest-christmas-market-grunewald-forestry-office",
@@ -1073,7 +1073,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:37.017Z"
+      "lastChecked": "2026-12-29T13:19:54.704Z"
     },
     {
       "id": "swedish-christmas-bazaar",
@@ -1110,7 +1110,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:37.948Z"
+      "lastChecked": "2026-12-29T13:19:55.700Z"
     },
     {
       "id": "christmas-market-wilmersdorfer-strasse-berlin",
@@ -1147,7 +1147,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:38.850Z"
+      "lastChecked": "2026-12-29T13:19:56.620Z"
     },
     {
       "id": "gendarmenmarkt",
@@ -1184,7 +1184,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:39.656Z"
+      "lastChecked": "2026-12-29T13:19:57.463Z"
     },
     {
       "id": "christmas-market-berliner-weihnachtszeit-berlin",
@@ -1221,7 +1221,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:40.343Z"
+      "lastChecked": "2026-12-29T13:19:58.283Z"
     },
     {
       "id": "alexanderplatz",
@@ -1258,7 +1258,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:41.135Z"
+      "lastChecked": "2026-12-29T13:19:59.225Z"
     },
     {
       "id": "christmas-market-sophienstrasse",
@@ -1295,7 +1295,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:41.964Z"
+      "lastChecked": "2026-12-29T13:20:00.171Z"
     },
     {
       "id": "christmas-market-nikolaiviertel-berlin",
@@ -1332,7 +1332,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:42.956Z"
+      "lastChecked": "2026-12-29T13:20:00.983Z"
     },
     {
       "id": "winter-market-schlossplatz-humboldt-forum",
@@ -1369,7 +1369,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:43.722Z"
+      "lastChecked": "2026-12-29T13:20:01.828Z"
     },
     {
       "id": "christmas-bazaar-atrium-federal-foreign-office",
@@ -1406,7 +1406,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:44.535Z"
+      "lastChecked": "2026-12-29T13:20:03.636Z"
     },
     {
       "id": "christmas-markets-manifesto-market",
@@ -1443,7 +1443,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:45.450Z"
+      "lastChecked": "2026-12-29T13:20:04.770Z"
     },
     {
       "id": "historic-christmas-train-berlin-s-bahn",
@@ -1480,7 +1480,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:46.166Z"
+      "lastChecked": "2026-12-29T13:20:05.687Z"
     },
     {
       "id": "silent-green-winterfest",
@@ -1517,7 +1517,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:46.981Z"
+      "lastChecked": "2026-12-29T13:20:06.636Z"
     },
     {
       "id": "winter-magic-terrace-laurent-perrier",
@@ -1554,7 +1554,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:47.798Z"
+      "lastChecked": "2026-12-29T13:20:07.767Z"
     },
     {
       "id": "christmas-market-potsdamer-platz-berlin",
@@ -1591,7 +1591,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:48.492Z"
+      "lastChecked": "2026-12-29T13:20:08.788Z"
     },
     {
       "id": "christmas-spree",
@@ -1628,7 +1628,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:49.363Z"
+      "lastChecked": "2026-12-29T13:20:09.908Z"
     },
     {
       "id": "heissa-holzmarkt-berlin",
@@ -1665,7 +1665,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:50.239Z"
+      "lastChecked": "2026-12-29T13:20:10.770Z"
     },
     {
       "id": "historischer-weihnachtsmarkt-raw-berlin",
@@ -1702,7 +1702,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:51.084Z"
+      "lastChecked": "2026-12-29T13:20:11.686Z"
     },
     {
       "id": "berliner-gluhwald",
@@ -1739,7 +1739,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:51.854Z"
+      "lastChecked": "2026-12-29T13:20:12.688Z"
     },
     {
       "id": "christmas-market-winterquartier-berlin",
@@ -1776,7 +1776,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:52.628Z"
+      "lastChecked": "2026-12-29T13:20:13.570Z"
     },
     {
       "id": "gifts-latam",
@@ -1813,7 +1813,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:53.399Z"
+      "lastChecked": "2026-12-29T13:20:14.438Z"
     },
     {
       "id": "machmit-market-mampe",
@@ -1850,7 +1850,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:54.071Z"
+      "lastChecked": "2026-12-29T13:20:15.411Z"
     },
     {
       "id": "merry-markthalle",
@@ -1887,7 +1887,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:54.938Z"
+      "lastChecked": "2026-12-29T13:20:16.437Z"
     },
     {
       "id": "norwegian-christmas-market-berlin",
@@ -1924,7 +1924,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:55.774Z"
+      "lastChecked": "2026-12-29T13:20:17.367Z"
     },
     {
       "id": "japanese-christmas-market",
@@ -1961,7 +1961,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:56.543Z"
+      "lastChecked": "2026-12-29T13:20:18.335Z"
     },
     {
       "id": "smallest-christmas-market-kreuzberg",
@@ -1998,7 +1998,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:57.225Z"
+      "lastChecked": "2026-12-29T13:20:19.146Z"
     },
     {
       "id": "christmas-bazaar-finnland-center-berlin",
@@ -2035,7 +2035,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:58.070Z"
+      "lastChecked": "2026-12-29T13:20:20.087Z"
     },
     {
       "id": "next-winter-edition-kuhlhaus-berlin",
@@ -2072,7 +2072,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:58.889Z"
+      "lastChecked": "2026-12-29T13:20:21.008Z"
     },
     {
       "id": "christmas-market-schoneberg",
@@ -2109,7 +2109,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:56:59.768Z"
+      "lastChecked": "2026-12-29T13:20:22.015Z"
     },
     {
       "id": "lgbtqia-winterdays-und-christmas-avenue",
@@ -2146,7 +2146,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:00.798Z"
+      "lastChecked": "2026-12-29T13:20:23.891Z"
     },
     {
       "id": "advent-lichter-genuss-natur-park-schoneberger-sudgelande",
@@ -2183,7 +2183,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:01.738Z"
+      "lastChecked": "2026-12-29T13:20:24.928Z"
     },
     {
       "id": "christmas-market-lehmanns-farm",
@@ -2220,7 +2220,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:02.539Z"
+      "lastChecked": "2026-12-29T13:20:25.845Z"
     },
     {
       "id": "exclusive-christmas-market-berlin-hotel-landhaus-alpinia",
@@ -2257,7 +2257,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:03.389Z"
+      "lastChecked": "2026-12-29T13:20:26.699Z"
     },
     {
       "id": "christmas-market-lichtenrade-berlin",
@@ -2294,7 +2294,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:04.131Z"
+      "lastChecked": "2026-12-29T13:20:28.448Z"
     },
     {
       "id": "naumanns-winter-beer-garden-and-fondue",
@@ -2331,7 +2331,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:04.946Z"
+      "lastChecked": "2026-12-29T13:20:29.325Z"
     },
     {
       "id": "nostalgic-advent-tours-bus-and-train",
@@ -2368,7 +2368,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:05.772Z"
+      "lastChecked": "2026-12-29T13:20:30.187Z"
     },
     {
       "id": "weihnachtsmarkt-wittenbergplatz",
@@ -2405,7 +2405,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:06.456Z"
+      "lastChecked": "2026-12-29T13:20:31.061Z"
     },
     {
       "id": "winter-market-tempelhof-airport",
@@ -2442,7 +2442,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:07.289Z"
+      "lastChecked": "2026-12-29T13:20:31.993Z"
     },
     {
       "id": "winterzauber-unterm-zelt",
@@ -2479,7 +2479,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:08.479Z"
+      "lastChecked": "2026-12-29T13:20:33.519Z"
     },
     {
       "id": "spandau",
@@ -2516,7 +2516,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:09.314Z"
+      "lastChecked": "2026-12-29T13:20:34.478Z"
     },
     {
       "id": "christmas-market-evangelischer-johannesstift-berlin",
@@ -2553,7 +2553,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:10.247Z"
+      "lastChecked": "2026-12-29T13:20:35.337Z"
     },
     {
       "id": "arts-crafts-christmas-market-gatow",
@@ -2590,7 +2590,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:11.073Z"
+      "lastChecked": "2026-12-29T13:20:36.214Z"
     },
     {
       "id": "kladower-christkindlmarkt",
@@ -2627,7 +2627,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:12.837Z"
+      "lastChecked": "2026-12-29T13:20:37.165Z"
     },
     {
       "id": "spandauer-winterland",
@@ -2664,7 +2664,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:13.518Z"
+      "lastChecked": "2026-12-29T13:20:37.984Z"
     },
     {
       "id": "advent-eco-market-kollwitzplatz-berlin",
@@ -2701,7 +2701,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:14.426Z"
+      "lastChecked": "2026-12-29T13:20:39.034Z"
     },
     {
       "id": "lucia-christmas-market-kulturbrauerei",
@@ -2738,7 +2738,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:15.277Z"
+      "lastChecked": "2026-12-29T13:20:39.933Z"
     },
     {
       "id": "adven-bazaar-kaspar-hauser-foundation-berlin",
@@ -2775,7 +2775,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:16.071Z"
+      "lastChecked": "2026-12-29T13:20:40.838Z"
     },
     {
       "id": "pankow-advent-market-heynhofe",
@@ -2812,7 +2812,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:16.956Z"
+      "lastChecked": "2026-12-29T13:20:41.779Z"
     },
     {
       "id": "weihnachtsrodeo-designweihnachtsmarkt",
@@ -2849,7 +2849,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:17.622Z"
+      "lastChecked": "2026-12-29T13:20:42.905Z"
     },
     {
       "id": "gluhweingarten",
@@ -2886,7 +2886,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:18.499Z"
+      "lastChecked": "2026-12-29T13:20:43.873Z"
     },
     {
       "id": "christmas-market-friedrichshagen-berlin",
@@ -2923,7 +2923,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:19.326Z"
+      "lastChecked": "2026-12-29T13:20:45.682Z"
     },
     {
       "id": "altglienicke-advent-market",
@@ -2960,7 +2960,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:20.150Z"
+      "lastChecked": "2026-12-29T13:20:46.589Z"
     },
     {
       "id": "christmas-market-freiheit-funfzehn-kopenick",
@@ -2997,7 +2997,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:21.008Z"
+      "lastChecked": "2026-12-29T13:20:47.565Z"
     },
     {
       "id": "christmas-20market-spaethschen-baumschulen-berlin",
@@ -3034,7 +3034,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:22.334Z"
+      "lastChecked": "2026-12-29T13:20:49.195Z"
     },
     {
       "id": "christmas-market-holyshitshopping-berlin",
@@ -3071,7 +3071,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:23.209Z"
+      "lastChecked": "2026-12-29T13:20:50.043Z"
     },
     {
       "id": "christmas-market-adventiamo-berlin",
@@ -3108,7 +3108,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:23.980Z"
+      "lastChecked": "2026-12-29T13:20:50.979Z"
     },
     {
       "id": "advent-market-hanffs-ruh",
@@ -3145,7 +3145,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:24.773Z"
+      "lastChecked": "2026-12-29T13:20:51.858Z"
     },
     {
       "id": "christmas-market-koepenick-christmas-island-berlin",
@@ -3182,7 +3182,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:25.643Z"
+      "lastChecked": "2026-12-29T13:20:52.801Z"
     },
     {
       "id": "winterwelt-grunau",
@@ -3219,7 +3219,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:26.539Z"
+      "lastChecked": "2026-12-29T13:20:53.759Z"
     },
     {
       "id": "christmas-tierpark",
@@ -3256,7 +3256,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:27.396Z"
+      "lastChecked": "2026-12-29T13:20:54.732Z"
     },
     {
       "id": "lichtenberger-winterzeit",
@@ -3293,7 +3293,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:28.104Z"
+      "lastChecked": "2026-12-29T13:20:55.550Z"
     },
     {
       "id": "christmas-party-berlin-animal-shelter",
@@ -3330,7 +3330,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:28.845Z"
+      "lastChecked": "2026-12-29T13:20:57.379Z"
     },
     {
       "id": "forest-winterlights-dark-matter",
@@ -3367,7 +3367,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:29.579Z"
+      "lastChecked": "2026-12-29T13:20:58.254Z"
     },
     {
       "id": "advent-bazaar-kirchengemeinde-luebars-berlin",
@@ -3404,7 +3404,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:30.487Z"
+      "lastChecked": "2026-12-29T13:20:59.258Z"
     },
     {
       "id": "kunsthandwerklicher-weihnachtsmarkt-frohnau-berlin",
@@ -3441,7 +3441,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:31.260Z"
+      "lastChecked": "2026-12-29T13:21:00.155Z"
     },
     {
       "id": "winter-market-alte-frachtkantine-txl",
@@ -3478,7 +3478,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:32.220Z"
+      "lastChecked": "2026-12-29T13:21:00.989Z"
     },
     {
       "id": "alt-kaulsdorf-christmas-market",
@@ -3515,7 +3515,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:33.027Z"
+      "lastChecked": "2026-12-29T13:21:01.908Z"
     },
     {
       "id": "advent-markt-alt-marzahn-berlin",
@@ -3552,7 +3552,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:33.704Z"
+      "lastChecked": "2026-12-29T13:21:02.863Z"
     },
     {
       "id": "christmas-market-alice-salomon-platz",
@@ -3589,7 +3589,7 @@
         "crowdsource": null
       },
       "vendorFile": null,
-      "lastChecked": "2026-12-28T13:57:34.490Z"
+      "lastChecked": "2026-12-29T13:21:03.845Z"
     }
   ]
 }
